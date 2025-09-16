@@ -27,5 +27,9 @@ Route::get('/', function () {
 });
 
 Route::get('/about', function () {
-    return 'about page';
+    return view('about');
+});
+
+Route::get('/contact', function () {
+    return view('contact');
 });
