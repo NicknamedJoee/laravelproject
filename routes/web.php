@@ -20,3 +20,12 @@ Route::middleware(['auth'])->group(function () {
 });
 
 require __DIR__.'/auth.php';
+
+
+Route::get('/', function () {
+    return 'home page';
+});
+
+Route::get('/about', function () {
+    return 'about page';
+});
